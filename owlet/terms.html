@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Terms of Use for Owlet, a personal finance tracking app for Android.">
+<meta name="theme-color" content="#e9e3d3">
+<title>Terms of Use – Owlet</title>
+<style>
+  :root {
+    color-scheme: light;
+    --desk: #ece8de;
+    --paper: #ffffff;
+    --ink: #22201b;
+    --faded: #6b655a;
+    --rule: #cfc7b4;
+    --accent: #1A4FE0;
+    --shadow: rgba(60, 50, 30, .14);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--desk);
+    color: var(--ink);
+    font: 1.0625rem/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    text-wrap: pretty;
+    counter-reset: sec;
+  }
+  .desk { padding: 2.5rem 1rem 4rem; }
+  .sheet {
+    max-width: 46rem;
+    margin: 0 auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    box-shadow: 0 1px 2px var(--shadow), 0 12px 32px -12px var(--shadow);
+    padding: 3.25rem 3rem 3rem;
+    position: relative;
+  }
+
+  .kicker {
+    margin: 0;
+    font-size: .8rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--faded);
+  }
+  h1 {
+    margin: .25rem 0 1.5rem;
+    font-size: 2.1rem;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -.01em;
+  }
+  .fields {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    margin: 0 0 2rem;
+  }
+  .fields div { padding: .55rem 0 .6rem; border-bottom: 1px solid var(--rule); }
+  .fields div:nth-last-child(-n+2) { border-bottom: 0; }
+  .fields div:nth-child(odd) { padding-right: 1rem; }
+  .fields dt {
+    font-size: .72rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--faded);
+  }
+  .fields dd { margin: 0; font-size: 1rem; word-break: break-word; }
+
+  .stamp {
+    position: absolute;
+    top: 2.6rem;
+    right: 2.4rem;
+    transform: rotate(6deg);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding: .2rem .6rem;
+    font: 700 .72rem/1.3 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    text-align: center;
+    opacity: .8;
+    border-radius: 3px;
+  }
+
+  .short {
+    border: 1px solid var(--ink);
+    padding: 1rem 1.25rem 1.1rem;
+    margin: 0 0 2.25rem;
+  }
+  .short h2 { all: unset; display: block; font-weight: 700; margin-bottom: .35rem; }
+  .short ul { margin: 0; padding-left: 1.2rem; }
+  .short li { margin: .2rem 0; }
+  .short p { margin: .6rem 0 0; font-size: .92rem; color: var(--faded); }
+
+  h2 {
+    counter-increment: sec;
+    counter-reset: cl;
+    margin: 2.4rem 0 .6rem;
+    padding-bottom: .3rem;
+    border-bottom: 1px solid var(--rule);
+    font-size: 1.05rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  h2::before { content: counter(sec) ".  "; color: var(--accent); }
+  .c, .list { margin: .7rem 0; padding-left: 3rem; position: relative; }
+  .c { counter-increment: cl; }
+  .c::before {
+    content: counter(sec) "." counter(cl);
+    position: absolute;
+    left: 0;
+    color: var(--faded);
+    font-size: .88rem;
+    font-variant-numeric: tabular-nums;
+    padding-top: .12rem;
+  }
+  .list { margin-top: -.2rem; }
+  .list ul { margin: 0; padding-left: 1.1rem; }
+  .list li { margin: .25rem 0; }
+
+  a { color: var(--accent); text-underline-offset: .15em; }
+  a:hover { text-decoration-thickness: 2px; }
+
+  .end {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 2px solid var(--ink);
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    font-size: .88rem;
+    color: var(--faded);
+  }
+
+  @media (max-width: 600px) {
+    .desk { padding: 0; }
+    .sheet { border-left: 0; border-right: 0; padding: 2rem 1.15rem 2.25rem; box-shadow: none; }
+    h1 { font-size: 1.75rem; }
+    .stamp { position: static; display: inline-block; transform: rotate(-2deg); margin-bottom: 1rem; }
+    .fields { grid-template-columns: 1fr; }
+    .fields div:nth-last-child(-n+2) { border-bottom: 1px solid var(--rule); }
+    .fields div:last-child { border-bottom: 0; }
+    .c, .list { padding-left: 2.4rem; }
+  }
+
+  @media print {
+    :root { --desk: #fff; --paper: #fff; --ink: #000; --faded: #444; --rule: #bbb; --accent: #000; }
+    .desk { padding: 0; }
+    .sheet { border: 0; box-shadow: none; padding: 0; max-width: none; }
+    body { font-size: 11pt; }
+    h2 { break-after: avoid; }
+    .c { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="desk">
+<main class="sheet">
+
+  <div class="stamp">In effect<br>17 Dec 2026</div>
+
+  <p class="kicker">Owlet · Personal finance tracker</p>
+  <h1>Terms of Use</h1>
+
+  <dl class="fields">
+    <div><dt>App</dt><dd>Owlet, a personal finance tracker</dd></div>
+    <div><dt>Effective</dt><dd>17 December 2026</dd></div>
+    <div><dt>Developer</dt><dd>Saurav Panda, India</dd></div>
+    <div><dt>Contact</dt><dd><a href="mailto:hello@dearlipu.is-a.dev">hello@dearlipu.is-a.dev</a></dd></div>
+  </dl>
+
+  <section class="short">
+    <h2>The short version</h2>
+    <ul>
+      <li>Owlet helps you record and understand your personal finances. It is not a bank or financial adviser.</li>
+      <li>Your financial records are designed to stay on your device. You are responsible for keeping your data safe.</li>
+      <li>Back up your information regularly. We may not be able to recover data if your device or backup is lost.</li>
+      <li>Calculations, budgets, reports and reminders are organisational tools. Verify important financial information yourself.</li>
+      <li>You own the financial information you enter into Owlet.</li>
+    </ul>
+    <p>This summary is only a guide. The numbered terms below are the actual agreement.</p>
+  </section>
+
+  <h2>About these terms</h2>
+  <p class="c">These terms cover your use of Owlet, an Android application designed to help you track income, expenses, accounts, budgets, transactions and other personal financial information.</p>
+  <p class="c">Owlet is developed and maintained by Saurav Panda, based in India. In these terms, “we”, “us” and “our” refer to the developer.</p>
+  <p class="c">By installing or using Owlet, you agree to these terms. If you do not agree, please stop using the app and uninstall it.</p>
+  <p class="c">How Owlet handles your personal information is explained in the separate Owlet Privacy Policy.</p>
+
+  <h2>Using Owlet</h2>
+  <p class="c">You may use Owlet for your personal financial organisation and record-keeping. Please do not:</p>
+  <div class="list"><ul>
+    <li>use the app for anything illegal or fraudulent;</li>
+    <li>attempt to damage, disrupt or interfere with the app;</li>
+    <li>bypass security measures or access features without authorisation;</li>
+    <li>copy, resell, redistribute or republish the app or its design without permission, except where applicable law allows it;</li>
+    <li>reverse engineer, modify or create competing products using the app’s protected code or materials, except where the law permits it;</li>
+    <li>use the app to violate another person’s rights or privacy.</li>
+  </ul></div>
+  <p class="c">You are responsible for using the app lawfully and appropriately.</p>
+
+  <h2>Your financial information</h2>
+  <p class="c">The financial information you enter into Owlet, including account names, balances, transactions, categories, budgets, notes and other records, belongs to you. We do not claim ownership of your personal financial records.</p>
+  <p class="c">You are responsible for ensuring that the information you enter is accurate and up to date. If you enter an incorrect transaction, balance or category, the reports and calculations generated by the app may also be incorrect.</p>
+  <p class="c">Owlet does not independently verify your bank balances, transactions, income, expenses or other financial records.</p>
+
+  <h2>Financial information and advice</h2>
+  <p class="c">Owlet is not a bank, payment service provider, financial institution, tax adviser, investment adviser or accounting professional.</p>
+  <p class="c">The app may display calculations, spending summaries, charts, budgets, trends and other financial information based on the records you enter. These features are intended to help you understand and organise your finances. They are not professional financial, investment, tax, legal or accounting advice.</p>
+  <p class="c">Do not make important financial, investment, tax or legal decisions based only on information displayed by Owlet. Check the relevant information with your bank, financial institution or a qualified professional where necessary.</p>
+
+  <h2>Accuracy of calculations and reports</h2>
+  <p class="c">We make reasonable efforts to ensure that calculations and reports work correctly. However, errors may occur because of incorrect user entries, software issues, rounding, currency settings, missing records, restored backups or other technical limitations.</p>
+  <p class="c">You should independently verify important balances, totals, payments and financial records before relying on them.</p>
+  <p class="c">We do not guarantee that every calculation or report will always be completely accurate or suitable for every financial situation.</p>
+
+  <h2>Offline operation and third-party services</h2>
+  <p class="c">Owlet is designed as an offline-first application. Its core financial tracking features are intended to work without requiring an online account or cloud service.</p>
+  <p class="c">Some device-level features may depend on Android, your device manufacturer or other installed services. Purchases, if offered, may be processed through Google Play.</p>
+  <p class="c">We do not control third-party services, their availability, policies or technical behaviour. Their own terms and privacy policies may apply when you use them.</p>
+  <p class="c">If future versions introduce online services or integrations, additional terms or privacy information may apply.</p>
+
+  <h2>Backup, restore and export</h2>
+  <p class="c">Owlet may provide options to back up, restore or export your financial information, depending on the features available in your installed version.</p>
+  <p class="c">You are responsible for keeping backup files safe and storing copies in a secure location.</p>
+  <p class="c">Restoring a backup may replace or overwrite information currently stored in the app. Always keep a separate copy of important data before restoring.</p>
+  <p class="c">Data may be lost through accidental deletion, device damage, device loss, app uninstallation, failed backups, corrupted files or incompatible backup versions. We cannot guarantee that lost or damaged financial records can be recovered.</p>
+
+  <h2>Reminders and recurring transactions</h2>
+  <p class="c">Owlet may provide recurring transaction schedules, payment reminders or similar notification features.</p>
+  <p class="c">Their delivery depends on Android permissions, notification settings, battery restrictions, device configuration and other factors outside our control.</p>
+  <p class="c">We try to make these features work reliably, but we cannot guarantee that every notification will arrive at the exact time or at all.</p>
+  <p class="c">Do not rely on Owlet as your only reminder for loan payments, credit card bills, rent, taxes, subscriptions or other important financial deadlines. Keep an additional reminder where missing a payment could cause a loss or penalty.</p>
+
+  <h2>App lock and privacy features</h2>
+  <p class="c">Owlet may provide an app lock, biometric authentication, privacy mode or similar security features.</p>
+  <p class="c">These features are intended to add protection to information displayed within the app. They do not guarantee complete protection against every form of unauthorised access.</p>
+  <p class="c">Your device security, screen lock, operating system, backups and physical access to your device also matter. You are responsible for protecting your device and any backup or export files containing your financial information.</p>
+
+  <h2>Paid features and purchases</h2>
+  <p class="c">If Owlet offers paid features or in-app purchases, the available features, price and purchase conditions will be displayed through Google Play before you complete the purchase.</p>
+  <p class="c">Payments made through Google Play are processed by Google. We do not receive or store your full card or bank payment details.</p>
+  <p class="c">Purchases may be associated with the Google account used to complete the transaction. You may need to use the same account to restore an eligible purchase.</p>
+  <p class="c">Google Play’s payment and refund terms also apply. Nothing in these terms removes any refund or consumer rights you have under applicable law.</p>
+
+  <h2>Who owns the app</h2>
+  <p class="c">The app’s source code, name, logo, visual design, graphics, written materials and other original elements belong to their respective owners and are protected by applicable intellectual property laws.</p>
+  <p class="c">You receive a personal, limited, non-exclusive and non-transferable licence to install and use Owlet on compatible devices for lawful personal purposes. This licence does not give you ownership of the app or permission to commercially redistribute it.</p>
+
+  <h2>Updates and changes to the app</h2>
+  <p class="c">Owlet may change over time. We may add, improve, modify or remove features, fix bugs, change supported Android versions or release updates.</p>
+  <p class="c">Some features may stop working on older devices or operating system versions.</p>
+  <p class="c">We will make reasonable efforts to keep the app useful and functional, but we cannot guarantee uninterrupted availability or that the app will always be free from errors.</p>
+
+  <h2>What we are responsible for</h2>
+  <p class="c">Owlet is provided as a personal finance tracking tool. It is not intended to replace professional financial services, banking records or official financial statements.</p>
+  <p class="c">To the extent permitted by applicable law, we are not responsible for indirect or consequential losses arising from your use of the app, including losses caused by incorrect entries, missed reminders, inaccurate reports, lost data, device problems or inability to use the app.</p>
+  <p class="c">We do not guarantee that Owlet will meet every user’s requirements or operate without interruption.</p>
+  <p class="c">Nothing in these terms excludes or limits liability that cannot legally be excluded under Indian law, including applicable consumer rights or liability arising from fraud or wilful misconduct.</p>
+
+  <h2>Ending your use</h2>
+  <p class="c">You may stop using Owlet at any time by uninstalling the app.</p>
+  <p class="c">Before uninstalling, make sure you have exported or backed up any financial information you want to keep.</p>
+  <p class="c">We may restrict or discontinue access to the app or particular features when reasonably necessary for security, legal compliance, maintenance or prevention of misuse.</p>
+
+  <h2>Changes to these terms</h2>
+  <p class="c">We may update these terms when the app, its features or applicable laws change.</p>
+  <p class="c">The latest version will be made available on the page where these terms are published. The effective date at the top indicates when the terms were last updated.</p>
+  <p class="c">For significant changes, we will make reasonable efforts to provide notice through the app or its Google Play listing. Where required by law, we will obtain your agreement.</p>
+
+  <h2>Governing law and disputes</h2>
+  <p class="c">These terms are governed by the laws of India.</p>
+  <p class="c">If you have a concern or dispute, please contact us first. We will make a reasonable effort to resolve the issue.</p>
+  <p class="c">If the matter cannot be resolved informally, it may be brought before the appropriate courts or consumer dispute authorities in India, subject to applicable law.</p>
+  <p class="c">Nothing in these terms removes your rights under Indian consumer protection law, including your right to approach the appropriate Consumer Disputes Redressal Commission.</p>
+  <p class="c">If any part of these terms is found to be unenforceable, the remaining provisions will continue to apply to the extent permitted by law.</p>
+
+  <h2>Contact</h2>
+  <p class="c">For questions, feedback, bug reports or concerns about these terms, contact <a href="mailto:hello@dearlipu.is-a.dev">hello@dearlipu.is-a.dev</a>.</p>
+
+  <div class="end">
+    <span>Owlet · Terms of Use</span>
+    <span>Effective 17 December 2026</span>
+  </div>
+
+</main>
+</div>
+</body>
+</html>
